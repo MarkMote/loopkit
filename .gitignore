@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+# per-run journals live in target repos under .planning/<loop>/journal/ (gitignored there too)

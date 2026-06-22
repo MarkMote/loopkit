@@ -1,0 +1,25 @@
+{
+  "name": "loopkit",
+  "version": "0.0.1",
+  "description": "Durable headless Claude Code loop orchestration",
+  "type": "module",
+  "bin": {
+    "loopkit": "bin/loopkit.mjs"
+  },
+  "scripts": {
+    "loopkit": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
